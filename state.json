@@ -1,10 +1,11 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "fails": {
-  "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8": 1,
-  "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8": 1,
-  "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8": 1,
-  "http://141.94.193.53/axn_black/index.m3u8": 1,
-  "https://a-cdn.herringnetwork.com/affiliate/oane/playlist.m3u8": 1
+  "https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8": 1,
+  "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8": 1,
+  "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8": 1,
+  "https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8": 1,
+  "https://reflector.watchtstv.com/hls/livestream.m3u8": 1,
+  "https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8": 1
  }
 }
